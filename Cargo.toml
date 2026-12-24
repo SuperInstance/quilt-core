@@ -1,0 +1,14 @@
+[package]
+name = "quilt-core"
+version = "0.1.0"
+edition = "2021"
+description = "The Quilt polyformalism core traits — BIND/LINK/EFFECT/VIEW/TICK/FORGET on any substrate"
+license = "MIT"
+authors = ["SuperInstance"]
+repository = "https://github.com/SuperInstance/quilt-core"
+documentation = "https://docs.rs/quilt-core"
+readme = "README.md"
+keywords = ["quilt", "reactive", "cellular", "polyformalism", "traits"]
+categories = ["data-structures", "rust-patterns"]
+
+[dependencies]
