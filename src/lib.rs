@@ -259,6 +259,12 @@ impl<V> SimpleFabric<V> {
     }
 }
 
+impl<V> Default for SimpleFabric<V> {
+    fn default() -> Self {
+        Self::new()
+    }
+}
+
 impl<V: 'static> Fabric for SimpleFabric<V> {
     type Cell = SimpleCell<V>;
     type Id = u64;
